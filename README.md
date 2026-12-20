@@ -31,12 +31,14 @@ the vault has no function that moves the fee recipient or switches on a buyback.
 
 | | Address |
 | :--- | :--- |
+| `NexwardVault`, the coin's creator fee wallet | [`0x1012dEA7991a42563c3A64dCA7d4B1391c0Ce51E`](https://robinhoodchain.blockscout.com/address/0x1012dEA7991a42563c3A64dCA7d4B1391c0Ce51E?tab=contract), deployed in block 142735552 ([transaction](https://robinhoodchain.blockscout.com/tx/0xb59000b6ecd5a78c6d0116f047544296b67ca3f5c9df0d83c7f3e677ca459bae)) |
 | Cause recipient, the EFF's published Ethereum address | `0x1ca9EB2a5C213d417269134b80111F57e1644105` |
 | Pons launch factory | `0x134216dE473810945cD63d6c874e7a5c42E64ced` |
 | Pons hook | `0xB496109611aAFb4F4B3792fff19F7bc80e5D65Cc` |
 | Pons fee escrow | `0xBb7CfC31ce0f041D8C63C6A21d8C1076e29EE95C` |
 
-The vault, the locker and the coin join this table with their deployment.
+The vault's source is an exact match on Sourcify and verified on the chain's explorer. The locker and the coin join
+this table when the vault names the coin.
 
 ## Build and test
 
