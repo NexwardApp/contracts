@@ -1,7 +1,8 @@
 # Nexward contracts
 
-Two contracts for Robinhood Chain (chain id 4663). The Nexward coin is launched on Pons into a Uniswap v4 pool, and
-`NexwardVault` is the coin's creator fee recipient there. The vault splits every Ethereum it receives in code: half to
+The Robinhood Chain (chain id 4663) version of the Nexward vault and locker. The Nexward coin on Solana uses
+[program](https://github.com/NexwardApp/program). Here `NexwardVault` is the creator fee recipient of a coin launched on
+Pons into a Uniswap v4 pool. The vault splits every Ethereum it receives in code: half to
 the EFF, half to a weekly stream for holders who lock the coin in `NexwardLocker`.
 
 ## How the fees move
